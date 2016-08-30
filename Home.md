@@ -1,6 +1,6 @@
 Welcome to the Kometa wiki!
 
-![](http://s33.postimg.org/7jgvb5wqn/Screenshot_from_2016_06_13_00_30_19.png)
+![](https://s10.postimg.org/dyhuu3fsp/Kometa.png)
 
 <H1>What it is</H1>
 
